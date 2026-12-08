@@ -15,7 +15,7 @@ jobs:
         with:
           gradle-version: 8.7
       - name: Unzip project
-        run: unzip -o KKKAA1999.zip -d src
+        run: unzip -o NetTree-Direct.zip -d src
       - name: Signing key
         working-directory: src/NetTree-Direct
         run: base64 -d app/shawky.jks.b64 > app/shawky.jks
